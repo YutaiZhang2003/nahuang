@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>奶黄试镜室 · 明前奶绿伪 3D 同人建模</title>
+<meta name="description" content="拖动让奶黄转头，试试好奇和鼓脸，换个角度打光。支持 4K 试镜与透明背景静帧导出。">
+<meta name="theme-color" content="#f8f7ee">
+<meta property="og:title" content="奶黄试镜室 · 明前奶绿伪 3D 同人建模">
+<meta property="og:description" content="拖动让奶黄转头，试试好奇和鼓脸，换个角度打光。支持 4K 试镜与透明背景静帧导出。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yutaizhang2003.github.io/nahuang/">
+<meta property="og:image" content="https://yutaizhang2003.github.io/nahuang/assets/view-4-e7818f74ab55.jpg">
+<link rel="icon" href="assets/leaf-76bf938fadbf.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/studio-8f011f0a0d05.css">
+<link rel="preload" href="assets/view-4-e7818f74ab55.jpg" as="image">
+</head>
+<body data-bg="garden">
+<main>
+ <header>
+  <div class="identity"><svg class="brand" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M4 24c7 1 17 3 21 14C14 39 7 35 4 24Z" fill="#91a17c" stroke-width="1.5"/>
+ <path d="M10 12c11 2 17 11 15 25C14 31 8 25 10 12Z" fill="#c6d5a6" stroke-width="1.5"/>
+ <path d="M25 35c-5-16-2-24 9-30 3 12 0 21-9 30Z" fill="#758861" stroke-width="1.5"/>
+ <path d="M24 38Q27 20 44 19C43 31 36 38 24 38Z" fill="#b4c387" stroke-width="1.5"/>
+ <path d="M14 19q9 12 11 23m5-28-5 24 13-13M12 31l13 7" stroke-width="1.3"/>
+ <path d="M17 1q0 6-6 6 6 0 6 6 0-6 6-6-6 0-6-6" fill="#c39451" stroke="none"/>
+</svg><h1>奶黄试镜室</h1><span class="version">V6.7.9</span></div>
+  <div class="tools">
+   <button id="idleTool" class="dynamic outline" aria-label="自动待机" aria-keyshortcuts="Y" aria-pressed="true" title="自动待机（Y）"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 14.5A8.2 8.2 0 0 1 9.5 4.4a8.4 8.4 0 1 0 10.1 10.1Z"/><path d="M17 2.5c0 3-1.5 4.5-4.5 4.5C15.5 7 17 8.5 17 11.5 17 8.5 18.5 7 21.5 7 18.5 7 17 5.5 17 2.5Z"/></svg><span>待机</span></button>
+   <button id="help" title="快捷键（?）" aria-label="快捷键（?）" aria-haspopup="dialog"><svg class="icon i-keyboard" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M6 9h.2m3.8 0h.2m3.8 0h.2m3.8 0h.2M6 12h.2m3.8 0h.2m3.8 0h.2m3.8 0h.2M9 15.4h6"/></svg><span>快捷键</span></button>
+   <button id="quality" class="dynamic outline" aria-pressed="false" aria-keyshortcuts="V" title="切换 4K 画布，3840 × 2160（V）" aria-label="4K 超清画布"><b>4K</b><span>超清</span></button>
+   <button id="snapshot" title="导出透明背景的 1920 × 1080 PNG（P）" aria-label="导出透明背景的 1920 × 1080 PNG（P）" class="outline dynamic" disabled><svg class="icon i-photo" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9a2 2 0 0 1 2-2h2l1.9-3h6.2L17 7h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><circle cx="12" cy="13" r="4"/></svg><span>导出静帧</span></button>
+   <button id="clean" title="隐藏界面，按 H 或 Esc 还原" aria-label="隐藏界面，按 H 或 Esc 还原" class="primary"><svg class="icon i-clean" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H5a1 1 0 0 0-1 1v3m12-4h3a1 1 0 0 1 1 1v3M4 16v3a1 1 0 0 0 1 1h3m12-4v3a1 1 0 0 1-1 1h-3"/><circle cx="12" cy="12" r="3"/></svg>净画面<kbd>H</kbd></button>
+  </div>
+ </header>
+ <div class="workspace">
+  <section class="monitor" aria-label="试镜画面">
+   <div id="stage">
+    <div id="frame">
+    <div class="scenery" aria-hidden="true">
+     <svg class="botany" aria-hidden="true" viewBox="0 0 360 500" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+ <g id="lily" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M0 0Q-36-30-29-98Q-9-73 0-69Q36-42 0 0M1 1Q-57 9-94-41Q-75-35-53-40Q-29-43 1 1M0-2Q-5 53 49 67Q47 54 48 44Q47 16 0-2M-1 0Q38 28 91-21Q79-23 66-33Q30-47-1 0" fill="#f9f8ee" fill-opacity=".45"/>
+  <path d="M-1 0C8-48 24-72 73-74C52-56 75-10-1 0ZM0-2C-32-13-68 10-72 63C-58 38-4 63 0-2Z" fill="#f9f8ee" fill-opacity=".65"/>
+  <path d="M-1-1Q-7-15-21-66M0 0Q16-37 52-59M2 0Q40 1 70-19M5 3Q33 24 39 52M1 0Q-48 19-56 41M-1 0Q-37-21-63-29"/>
+  <path d="M1 0Q-20-21-50-49M1 0Q-27-15-51-15M1 0Q-20-25-31-53"/>
+  <g fill="currentColor"><ellipse cx="-52" cy="-49" rx="4.5" ry="2.5" transform="rotate(29 -52 -49)"/><ellipse cx="-31" cy="-53" rx="4" ry="2.4" transform="rotate(56 -31 -53)"/><ellipse cx="-51" cy="-15" rx="4.6" ry="2.4"/></g>
+ </g>
+ </defs>
+ <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.25">
+  <path d="M-9 539Q147 303 103 156M66 405Q103 332 211 302M92 338Q86 281-12 254M-15 498Q112 405 234 429"/>
+  <path d="M25 477Q-10 377 18 307Q16 336 32 378Q50 419 25 477ZM38 475Q158 383 193 381Q152 440 38 475ZM115 259Q186 209 164 99Q152 163 129 186Q112 215 115 259ZM110 274Q42 248 25 151Q38 175 76 191Q113 212 110 274Z" fill="currentColor" fill-opacity=".12"/>
+  <path d="M22 455Q22 419 23 377M90 444L163 401M119 242L148 167M105 262L61 200"/>
+ </g>
+ <use href="#lily" transform="translate(102 144) rotate(12) scale(.94)"/>
+ <use href="#lily" transform="translate(205 299) rotate(70) scale(.67)"/>
+ <g fill="#b39557"><path d="M222 108q1 13 10 14-9 1-10 14-1-13-10-14 9-1 10-14M54 34q1 8 7 9-6 1-7 9-1-8-7-9 6-1 7-9M275 368q1 9 8 10-7 1-8 10-1-9-8-10 7-1 8-10"/><circle cx="203" cy="168" r="2.6"/><circle cx="243" cy="106" r="2"/></g>
+</svg>
+<svg class="botany right" aria-hidden="true" viewBox="0 0 360 500"><use href="#lily" transform="translate(53 144) rotate(40) scale(1.3)"/><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M-34 386Q89 246 54 144M21 301Q113 254 126 148Q112 173 86 190Q44 213 21 301M39 280Q68 224 99 192"/></g></svg>
+    </div>
+    <img id="still" src="assets/view-4-e7818f74ab55.jpg" fetchpriority="high" alt="奶黄下半框正面预览">
+    <canvas id="surface" width="1100" height="1080" tabindex="0" aria-label="拖动转头，双击回正，方向键微调"></canvas>
+    <canvas id="reduced" aria-hidden="true" hidden></canvas>
+    </div>
+    <div id="loading" role="status"><noscript>请启用 JavaScript 查看试镜。</noscript><span>正在载入模型…</span></div>
+    <div class="overlay status"><i></i><span id="mode">自由试镜</span><button id="retry" hidden onclick="location.reload()">重新载入</button></div>
+    <div class="overlay view">
+     <button id="turnTool" class="dynamic" title="侧脸纵深已开启，点击对照上一版（X）" aria-keyshortcuts="X" aria-pressed="true" aria-label="侧脸纵深"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></svg><span>立体</span></button>
+     <button id="hairTool" class="dynamic" title="发丝动态已开启，点击对比旧版（W）" aria-keyshortcuts="W" aria-pressed="true" aria-label="分层发丝动态"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 13Q4 4 12 5c5 1 5 6 10 4M3 17q3-11 10-6c3 2 5 5 9 2M5 21q2-8 6-6c3 1 5 6 10 3"/></svg><span>发丝</span></button>
+     <button id="lightTool" class="dynamic" title="面部布光（S）" aria-expanded="false" aria-controls="lightPanel" aria-keyshortcuts="S"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><g id="sun"><circle cx="12" cy="12" r="4.8"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.1 2.1m11.4 11.4 2.1 2.1m0-15.6-2.1 2.1M6.3 17.7l-2.1 2.1"/></g></svg><span>布光</span></button>
+     <button id="zoom" title="切换近景（Z）" aria-label="切换近景（Z）" aria-pressed="false" class="dynamic"><svg class="icon i-zoom" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6M7 10h6"/><path class="plus" d="M10 7v6"/></svg><span>近景</span></button>
+     <button id="full" title="切换全屏（F）" aria-label="切换全屏（F）" aria-pressed="false"><svg class="icon i-full" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4M4 4l5 5m6 6 5 5M4 20l5-5m6-6 5-5"/></svg><svg class="icon i-return" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h5V4m6 0v5h5M4 15h5v5m6 0v-5h5"/></svg></button>
+    </div>
+    <div class="overlay palette dynamic" role="group" aria-label="背景">
+     <button title="花房背景" aria-label="花房背景" aria-pressed="true" data-scene="garden"></button>
+     <button title="米白背景" aria-label="米白背景" aria-pressed="false" data-scene="milk"></button>
+     <button title="墨灰背景" aria-label="墨灰背景" aria-pressed="false" data-scene="ink"></button>
+     <button title="蓝幕背景" aria-label="蓝幕背景" aria-pressed="false" data-scene="blue"></button>
+     <label title="自定义纯色" id="custom"><input type="color" id="color" value="#8eaca1" aria-label="选择自定义纯色"></label>
+    </div>
+    <div class="overlay align dynamic" role="group" aria-label="人物构图">
+     <button id="align0" title="居左（J）" aria-label="居左（J）" aria-pressed="false"><svg class="icon i-align" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.7"/><rect x="5.5" y="8" width="4.7" height="8" rx="1.3" fill="currentColor" stroke-width="1"/></svg></button>
+     <button id="align1" title="居中（K）" aria-label="居中（K）" aria-pressed="true"><svg class="icon i-align" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.7"/><rect x="9.65" y="8" width="4.7" height="8" rx="1.3" fill="currentColor" stroke-width="1"/></svg></button>
+     <button id="align2" title="居右（L）" aria-label="居右（L）" aria-pressed="false"><svg class="icon i-align" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.7"/><rect x="13.8" y="8" width="4.7" height="8" rx="1.3" fill="currentColor" stroke-width="1"/></svg></button>
+    </div>
+    <button id="back" title="退出净画面（H）" aria-label="退出净画面（H）" ><svg class="icon i-return" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h5V4m6 0v5h5M4 15h5v5m6 0v-5h5"/></svg>返回试镜</button>
+   </div>
+   <div class="transport dynamic">
+    <div class="controls">
+     <button id="play" title="播放或暂停（空格）" aria-label="播放或暂停（空格）" aria-pressed="false" class="primary"><svg class="icon i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.7a1 1 0 0 1 1.5-.9l12 7.3a1 1 0 0 1 0 1.8l-12 7.3a1 1 0 0 1-1.5-.9Z" fill="currentColor" stroke="none"/></svg><svg class="icon i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke-width="4"/></svg></button>
+     <div class="tracks" role="group" aria-label="循环动作">
+      <button id="sway" title="歪头回正与连续点头（5）" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 13Q4 4 12 5c5 1 5 6 10 4M3 17q3-11 10-6c3 2 5 5 9 2M5 21q2-8 6-6c3 1 5 6 10 3"/></svg>晃头</button>
+      <button id="arc" title="环视（1）" aria-label="环视（1）" aria-pressed="true"><svg class="icon i-arc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.3 8.5C3.8 9.3 2 10.4 2 12.2c0 2.5 4.5 4.4 10 4.4s10-1.9 10-4.4c0-1.6-1.8-3.1-5.5-4L13 8"/><path d="m15 5-3 3 3 3"/></svg>环视</button>
+      <button id="side" title="左右转头（2）" aria-label="左右转头（2）" aria-pressed="false"><svg class="icon i-side" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h20M6.8 7.2 2 12l4.8 4.8M17.2 7.2 22 12l-4.8 4.8"/></svg>转头</button>
+      <button id="lift" title="抬头低头（3）" aria-label="抬头低头（3）" aria-pressed="false"><svg class="icon i-lift" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M7.2 6.8 12 2l4.8 4.8M7.2 17.2 12 22l4.8-4.8"/></svg>俯仰</button>
+      <button id="acting" aria-pressed="false" title="表情演示（4）"><svg class="icon i-smile" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4"/><path d="M6.8 10.8Q8.5 8 10 10.8m4 0q1.5-2.8 3.2 0M9 14q3 4 6 0"/></svg>表情</button>
+     </div>
+     <div class="spacer"></div>
+     <div class="counter"><time id="current">00:00.00</time><span>/</span><time id="duration">00:15.00</time></div>
+     <button id="restart" title="从头播放（R）" aria-label="从头播放（R）" ><svg class="icon i-restart" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.7 9a8.6 8.6 0 1 1 .8 8M3 3.8v5.8h5.8"/></svg></button>
+     <label class="rate"><select id="speed" aria-label="播放速度" title="播放速度">
+      <option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1.0×</option><option value="1.5">1.5×</option><option value="2">2.0×</option>
+     </select><svg class="icon i-down" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
+    </div>
+    <div class="timeline">
+     <button id="prev" title="上一帧（,）" aria-label="上一帧（,）" ><svg class="icon i-prev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6v12m13-12-9 6 9 6Z"/></svg></button>
+     <input id="seek" type="range" step="1" min="0" max="899" value="0" aria-label="逐帧定位">
+     <button id="next" title="下一帧（.）" aria-label="下一帧（.）" ><svg class="icon i-next" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6v12M6 6l9 6-9 6Z"/></svg></button>
+    </div>
+   </div>
+  </section>
+  <aside>
+   <div id="lightPanel" class="dynamic" role="region" aria-labelledby="lightHeading" hidden>
+    <div class="heading">
+     <h2 id="lightHeading"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#sun"/></svg>面部布光</h2>
+     <button id="lightDone" title="返回动作面板，保留布光（S）"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5-7 7 7 7M2 12h19"/></svg>返回动作</button>
+    </div>
+    <div class="lightPicker">
+     <div class="dialWrap">
+      <div id="lightDial" title="拖动光点改变光源方向" aria-hidden="true">
+       <canvas id="lightBall" width="236" height="236"></canvas>
+       <svg viewBox="0 0 200 200" aria-hidden="true">
+        <circle cx="100" cy="100" r="81" fill="none" stroke="#a1a082" stroke-opacity=".52"/>
+        <path d="M34 100H166M100 34V166" stroke="#837d61" stroke-dasharray="2 4" stroke-opacity=".43"/>
+        <g fill="none" stroke="#fffef5" stroke-opacity=".54"><ellipse cx="100" cy="100" rx="74" ry="31"/><ellipse cx="100" cy="100" ry="74" rx="31"/></g>
+        <g fill="#676d5d"><text x="100" y="11">上</text><text x="100" y="190">下</text><text x="10" y="101">左</text><text x="190" y="101">右</text></g>
+       </svg>
+       <div id="sunPoint"><svg class="icon" viewBox="0 0 24 24"><use href="#sun"/></svg></div>
+      </div>
+      <p>拖动光点改变光位</p>
+     </div>
+     <div id="lightGrid" role="group" aria-label="光位预设"></div>
+    </div>
+    <div class="lightSliders">
+     <div><label for="azimuth">水平</label><input id="azimuth" type="range" min="-90" max="90" value="0" aria-label="灯光水平角度"><span><input id="azimuthValue" type="number" min="-90" max="90" value="0" aria-label="输入灯光水平角度">°</span></div>
+     <div><label for="elevation">高度</label><input id="elevation" type="range" min="-80" max="80" value="0" aria-label="灯光高度角度"><span><input id="elevationValue" type="number" min="-80" max="80" value="0" aria-label="输入灯光高度角度">°</span></div>
+     <div><label for="power">强度</label><input id="power" type="range" min="0" max="100" value="72" aria-label="打光强度"><span><input id="powerValue" type="number" min="0" max="100" value="72" aria-label="输入打光强度">%</span></div>
+     <div><label for="softness">柔和度</label><input id="softness" type="range" min="0" max="100" value="64" aria-label="光线柔和度"><span><input id="softnessValue" type="number" min="0" max="100" value="64" aria-label="输入光线柔和度">%</span></div>
+    </div>
+    <div class="lightActions">
+     <button id="compareLight" aria-pressed="false" class="outline" aria-keyshortcuts="C" title="对照原光，保留光位（C）"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18Z" fill="currentColor"/></svg><span>原光对照</span><kbd>C</kbd></button>
+     <button id="resetLight" title="恢复正面光和默认强度、柔和度" class="outline"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.7 9a8.6 8.6 0 1 1 .8 8M3 3.8v5.8h5.8"/></svg>重置</button>
+    </div>
+   </div>
+   <div class="panel-tabs dynamic" role="group" aria-label="试镜工具">
+    <button data-tool="presets" aria-pressed="true">姿势</button>
+    <button data-tool="angles" aria-pressed="false">角度</button>
+    <button data-tool="expressions" aria-pressed="false">表情</button>
+   </div>
+   <section class="presets">
+    <div class="heading"><h2><svg class="icon i-grid" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.8"/><rect x="14" y="3" width="7" height="7" rx="1.8"/><rect x="3" y="14" width="7" height="7" rx="1.8"/><rect x="14" y="14" width="7" height="7" rx="1.8"/></svg>姿势预设</h2><button id="reset" title="正面睁眼（Home）" aria-label="正面睁眼（Home）" ><svg class="icon i-restart" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.7 9a8.6 8.6 0 1 1 .8 8M3 3.8v5.8h5.8"/></svg>回正</button></div>
+    <div id="grid"></div>
+   </section>
+   <section class="angles dynamic">
+    <div class="heading"><h2><svg class="icon i-tune" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h3m4 0h11M3 12h11m4 0h3M3 18h5m4 0h9"/><circle cx="8" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="10" cy="18" r="2"/></svg>角度微调</h2>
+     <button id="posture" aria-pressed="true" aria-keyshortcuts="N" title="保持当前角度，对比肩颈联动（N）">肩颈联动<i aria-hidden="true"></i></button>
+    </div>
+    <label>转头<input id="yaw" type="range" min="-25" max="25" step="0.1" value="0" aria-label="转头角度"><output for="yaw">0.0°</output></label>
+    <label>俯仰<input id="pitch" type="range" min="-13" max="11" step="0.1" value="0" aria-label="俯仰角度"><output for="pitch">0.0°</output></label>
+    <label>侧倾<input id="roll" type="range" min="-13" max="13" step="0.1" value="0" aria-label="侧倾角度"><output for="roll">0.0°</output></label>
+   </section>
+   <section class="expressions dynamic">
+    <div class="heading"><h2><svg class="icon i-face" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 10v1m6-1v1m-6 3q3 3.5 6 0"/></svg>表情</h2><div class="faceTools"><button id="openEyes" title="睁眼（O）" aria-label="睁眼（O）" aria-pressed="true"><svg class="icon i-eye" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12Q12-2 22 12 12 26 2 12Z"/><circle cx="12" cy="12" r="3.3"/></svg><span>睁眼</span></button><button id="hold" aria-pressed="false" title="将表情保持在最明显的一刻，仍可转头（Q）"><svg class="icon i-pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8l-1 7 3.5 4H5.5L9 10 8 3ZM12 14v7"/></svg>保持</button></div></div>
+    <div class="faces" role="group" aria-label="表情">
+     <button id="curious" class="coverFace" title="千反田好奇（6）" aria-keyshortcuts="6" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><g transform="rotate(13 11 13)"><path d="M13 4.1A9 9 0 1 0 19.9 11"/><circle cx="8" cy="12" r="1.2"/><circle cx="14" cy="12" r="1.2"/><path d="M8.6 16q2.4 3.7 4.8 0Z"/></g><path d="M19 1.8q.4 3.3 3.5 3.6Q19.4 5.8 19 9q-.4-3.2-3.5-3.6Q18.6 5 19 1.8Z"/></svg>千反田好奇</button>
+     <button id="puff" class="coverFace" title="菲伦鼓脸（7）" aria-keyshortcuts="7" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10a8.6 8.6 0 0 1 17 0c3.4 5.2-.2 10.8-8.5 10.8S.1 15.2 3.5 10ZM6.3 8.4l3.2.9m5 0 3.2-.9M8.5 12v.7m7-.7v.7M10.5 16h3"/></svg>菲伦鼓脸</button>
+     <button id="blink" title="慢眨一次（B）" aria-label="慢眨一次（B）" aria-pressed="false"><svg class="icon i-blink" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10q9 10 18 0m-15 3-2 3m16 0-2-3m-6 2v3M14 5l1-2m3 4 2-2"/></svg>慢眨眼</button>
+     <button id="smile" title="闭眼浅笑（M）" aria-label="闭眼浅笑（M）" aria-pressed="false"><svg class="icon i-smile" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4"/><path d="M6.8 10.8Q8.5 8 10 10.8m4 0q1.5-2.8 3.2 0M9 14q3 4 6 0"/></svg>浅笑</button>
+     <button id="disdain" title="嫌弃脸（E）" aria-label="嫌弃脸（E）" aria-keyshortcuts="E" aria-pressed="false"><svg class="icon i-disdain" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4"/><path d="M6 7.5q2 1 4.25 1.25M18 7.5q-2 1-4.25 1.25M6 11h4.25M18 11h-4.25M8.3 11v1.3m7.4-1.3v1.3M9.7 16.2h4.6"/></svg>嫌弃脸</button>
+     <button id="winkL" title="画面左侧眨眼（A）" aria-pressed="false"><svg class="icon i-winkL" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4"/><path d="m7 10 3 1-3 1m9-2v1m-7 3.5q3 3 6 0"/></svg>左眨眼</button>
+     <button id="winkR" title="画面右侧眨眼（D）" aria-pressed="false"><svg class="icon i-winkR" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4"/><path d="m17 10-3 1 3 1m-9-2v1m1 3.5q3 3 6 0"/></svg>右眨眼</button>
+     <button id="brow" title="挑眉（T）" aria-pressed="false"><svg class="icon i-brow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9q4-5 9-1M5 14q6-6 14 0-7 6-14 0Zm10-9q4-1 6 2"/><circle cx="12" cy="14" r="2.4" fill="currentColor"/></svg>挑眉</button>
+     <button id="glance" title="移开视线（G）" aria-pressed="false"><svg class="icon i-glance" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12Q12-2 22 12 12 26 2 12Z"/><circle cx="15" cy="12" r="3.3" fill="currentColor"/></svg>侧目</button>
+     <button id="pout" title="抿嘴（U）" aria-pressed="false"><svg class="icon i-pout" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4"/><path d="M8 11h2m4 0h2M9 16q3-2.5 6 0"/></svg>抿嘴</button>
+     <button id="gasp" title="轻轻张嘴（I）" aria-pressed="false"><svg class="icon i-gasp" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4"/><path d="M8 9v1m8-1v1"/><ellipse cx="12" cy="15" rx="2" ry="2.3"/></svg>惊讶</button>
+    </div>
+   </section>
+  </aside>
+ </div>
+ <footer class="dynamic"><div><svg class="icon i-mouse" viewBox="0 0 24 24" aria-hidden="true"><rect x="5.4" y="2.3" width="13.2" height="19.4" rx="6.6"/><path d="M12 6v4"/></svg>拖动转头<span>·</span>双击回正</div><div><kbd>Space</kbd>播放 / 暂停 <kbd>← ↑ ↓ →</kbd>微调 <kbd>Z</kbd>近景 <kbd>H</kbd>净画面</div></footer>
+</main>
+<dialog id="shortcuts" aria-labelledby="keys-title">
+ <div class="heading"><h2 id="keys-title">试镜快捷键</h2><button id="dismiss" title="关闭" aria-label="关闭" ><svg class="icon i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+ <dl>
+ <div><dt>播放 / 暂停</dt><dd><kbd>Space</kbd></dd></div>
+ <div><dt>开关自动待机</dt><dd><kbd>Y</kbd></dd></div>
+ <div><dt>环视 / 转头 / 俯仰 / 表情</dt><dd><kbd>1　2　3　4</kbd></dd></div>
+ <div><dt>晃头试镜 / 对比前一版发丝</dt><dd><kbd>5　W</kbd></dd></div>
+ <div><dt>从头播放</dt><dd><kbd>R</kbd></dd></div>
+ <div><dt>上一帧 / 下一帧</dt><dd><kbd>,　.</kbd></dd></div>
+ <div><dt>转头或俯仰，按住 Shift 加大步幅</dt><dd><kbd>← ↑ ↓ →</kbd></dd></div>
+ <div><dt>回正并睁眼</dt><dd><kbd>Home</kbd></dd></div>
+ <div><dt>睁眼 / 慢眨眼 / 浅笑</dt><dd><kbd>O　B　M</kbd></dd></div>
+ <div><dt>左眨眼 / 右眨眼 / 挑眉</dt><dd><kbd>A　D　T</kbd></dd></div>
+ <div><dt>侧目 / 抿嘴 / 惊讶 / 嫌弃脸</dt><dd><kbd>G　U　I　E</kbd></dd></div>
+ <div><dt>千反田好奇 / 菲伦鼓脸</dt><dd><kbd>6　7</kbd></dd></div>
+ <div><dt>开关肩颈联动</dt><dd><kbd>N</kbd></dd></div>
+ <div><dt>对照侧脸纵深，保留当前姿势与光位</dt><dd><kbd>X</kbd></dd></div>
+ <div><dt>打开 / 收起面部布光</dt><dd><kbd>S</kbd></dd></div>
+ <div><dt>切换原光 / 当前布光</dt><dd><kbd>C</kbd></dd></div>
+ <div><dt>保持单个表情</dt><dd><kbd>Q</kbd></dd></div>
+ <div><dt>近景 / 全貌</dt><dd><kbd>Z</kbd></dd></div>
+ <div><dt>居左 / 居中 / 居右</dt><dd><kbd>J　K　L</kbd></dd></div>
+ <div><dt>切换全屏</dt><dd><kbd>F</kbd></dd></div>
+ <div><dt>切换净画面</dt><dd><kbd>H</kbd></dd></div>
+ <div><dt>切换 4K 画布与静帧分辨率</dt><dd><kbd>V</kbd></dd></div>
+ <div><dt>导出透明底静帧</dt><dd><kbd>P</kbd></dd></div>
+ </dl>
+ <p>4K 模式锁定 16∶9 画幅并导出 3840 × 2160 静帧，关闭后导出 1920 × 1080。净画面会隐藏所有控件与指针。按 H 或 Esc 返回，也可轻触画面或将鼠标移至左上角显示返回按钮。</p>
+</dialog>
+<div id="notice" role="status" hidden></div>
+<script defer src="assets/studio-28f73e5295bc.js" onerror="document.querySelector('#loading span').textContent='加载失败，请刷新重试'"></script>
+</body>
+</html>
