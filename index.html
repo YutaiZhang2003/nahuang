@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <title>奶黄试镜室 · 明前奶绿伪 3D 同人建模</title>
-<meta name="description" content="看奶黄读弹幕，暂停切换自然表演和经典表演。拖动转头、试表情、换个角度打光，支持 4K 试镜与透明背景静帧导出。">
+<meta name="description" content="看奶黄读弹幕、忍笑、鼓脸。拖动转头、试表情、换个角度打光，支持 4K 试镜与透明背景静帧导出。">
 <meta name="theme-color" content="#f8f7ee">
 <meta property="og:title" content="奶黄试镜室 · 明前奶绿伪 3D 同人建模">
-<meta property="og:description" content="看奶黄读弹幕，暂停切换自然表演和经典表演。拖动转头、试表情、换个角度打光，支持 4K 试镜与透明背景静帧导出。">
+<meta property="og:description" content="看奶黄读弹幕、忍笑、鼓脸。拖动转头、试表情、换个角度打光，支持 4K 试镜与透明背景静帧导出。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://yutaizhang2003.github.io/nahuang/">
 <meta property="og:image" content="https://yutaizhang2003.github.io/nahuang/assets/view-4-e7818f74ab55.jpg">
 <link rel="icon" href="assets/leaf-76bf938fadbf.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/studio-4bc90e3da984.css">
+<link rel="stylesheet" href="assets/studio-b9e9f0819b2f.css">
 <link rel="preload" href="assets/view-4-e7818f74ab55.jpg" as="image">
 </head>
 <body data-bg="garden">
@@ -26,9 +26,8 @@
  <path d="M24 38Q27 20 44 19C43 31 36 38 24 38Z" fill="#b4c387" stroke-width="1.5"/>
  <path d="M14 19q9 12 11 23m5-28-5 24 13-13M12 31l13 7" stroke-width="1.3"/>
  <path d="M17 1q0 6-6 6 6 0 6 6 0-6 6-6-6 0-6-6" fill="#c39451" stroke="none"/>
-</svg><h1>奶黄试镜室</h1><button id="take" class="version dynamic" title="同帧对照 7.1 与 7.2（Shift + 0）" aria-label="使用新版动作" aria-pressed="true" aria-keyshortcuts="Shift+0">V7.2.0</button></div>
+</svg><h1>奶黄试镜室</h1><span class="version">V7.2.1</span></div>
   <div class="tools">
-   <button id="presenceTool" class="dynamic outline" aria-label="自然表演" aria-keyshortcuts="0" aria-pressed="true" title="切换到原有表演，保留播放位置（0）"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12Q12-2 22 12Q12 26 2 12Z"/><circle cx="12" cy="12" r="3.4"/><path d="M12 2V1m7 4 1-1M5 5 4 4"/></svg><span id="presenceName">自然表演</span></button>
    <button id="idleTool" class="dynamic outline" aria-label="自动待机" aria-keyshortcuts="Y" aria-pressed="true" title="自动待机（Y）"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 14.5A8.2 8.2 0 0 1 9.5 4.4a8.4 8.4 0 1 0 10.1 10.1Z"/><path d="M17 2.5c0 3-1.5 4.5-4.5 4.5C15.5 7 17 8.5 17 11.5 17 8.5 18.5 7 21.5 7 18.5 7 17 5.5 17 2.5Z"/></svg><span>待机</span></button>
    <button id="help" title="快捷键（?）" aria-label="快捷键（?）" aria-haspopup="dialog"><svg class="icon i-keyboard" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M6 9h.2m3.8 0h.2m3.8 0h.2m3.8 0h.2M6 12h.2m3.8 0h.2m3.8 0h.2m3.8 0h.2M9 15.4h6"/></svg><span>快捷键</span></button>
    <button id="quality" class="dynamic outline" aria-pressed="false" aria-keyshortcuts="V" title="切换 4K 画布，3840 × 2160（V）" aria-label="4K 超清画布"><b>4K</b><span>超清</span></button>
@@ -93,8 +92,8 @@
     <div class="controls">
      <button id="play" title="播放或暂停（空格）" aria-label="播放或暂停（空格）" aria-pressed="false" class="primary"><svg class="icon i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.7a1 1 0 0 1 1.5-.9l12 7.3a1 1 0 0 1 0 1.8l-12 7.3a1 1 0 0 1-1.5-.9Z" fill="currentColor" stroke="none"/></svg><svg class="icon i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke-width="4"/></svg></button>
      <div class="tracks" role="group" aria-label="循环动作">
-      <button id="reading" aria-pressed="true" aria-keyshortcuts="8" title="读弹幕，按 0 对照两种表演（8）"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12q3 0 3 3v8q0 3-3 3h-7l-5 3v-3q-3 0-3-3V7q0-3 3-3Z"/><path d="M7 9h10M7 13h6"/></svg>读弹幕</button>
-      <button id="laugh" title="憋笑失败，按 0 对照嘴形与肌肉联动（Shift + M）" aria-keyshortcuts="Shift+M" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4"/><path d="M6 10q2-3 4 0m4 0q2-3 4 0M8 14q4 2 8 0-4 8-8 0Z"/></svg>憋笑</button>
+      <button id="reading" aria-pressed="true" aria-keyshortcuts="8" title="读弹幕（8）"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12q3 0 3 3v8q0 3-3 3h-7l-5 3v-3q-3 0-3-3V7q0-3 3-3Z"/><path d="M7 9h10M7 13h6"/></svg>读弹幕</button>
+      <button id="laugh" title="憋笑失败（Shift + M）" aria-keyshortcuts="Shift+M" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4"/><path d="M6 10q2-3 4 0m4 0q2-3 4 0M8 14q4 2 8 0-4 8-8 0Z"/></svg>憋笑</button>
       <button id="sway" title="歪头回正与连续点头（5）" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 13Q4 4 12 5c5 1 5 6 10 4M3 17q3-11 10-6c3 2 5 5 9 2M5 21q2-8 6-6c3 1 5 6 10 3"/></svg>晃头</button>
       <button id="arc" title="环视（1）" aria-label="环视（1）" aria-pressed="false"><svg class="icon i-arc" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.3 8.5C3.8 9.3 2 10.4 2 12.2c0 2.5 4.5 4.4 10 4.4s10-1.9 10-4.4c0-1.6-1.8-3.1-5.5-4L13 8"/><path d="m15 5-3 3 3 3"/></svg>环视</button>
       <button id="side" title="左右转头（2）" aria-label="左右转头（2）" aria-pressed="false"><svg class="icon i-side" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h20M6.8 7.2 2 12l4.8 4.8M17.2 7.2 22 12l-4.8 4.8"/></svg>转头</button>
@@ -193,8 +192,6 @@
  <div><dt>开关自动待机</dt><dd><kbd>Y</kbd></dd></div>
  <div><dt>憋笑失败 / 忍笑</dt><dd><kbd>⇧ M　⇧ B</kbd></dd></div>
  <div><dt>读弹幕</dt><dd><kbd>8</kbd></dd></div>
- <div><dt>同帧对照 7.1 / 7.2 动作</dt><dd><kbd>⇧ 0</kbd></dd></div>
- <div><dt>自然 / 经典表演，保留当前帧</dt><dd><kbd>0</kbd></dd></div>
  <div><dt>环视 / 转头 / 俯仰 / 表情</dt><dd><kbd>1　2　3　4</kbd></dd></div>
  <div><dt>晃头试镜 / 对比前一版发丝</dt><dd><kbd>5　W</kbd></dd></div>
  <div><dt>从头播放</dt><dd><kbd>R</kbd></dd></div>
@@ -221,6 +218,6 @@
  <p>4K 模式锁定 16∶9 画幅并导出 3840 × 2160 静帧，关闭后导出 1920 × 1080。净画面会隐藏所有控件与指针。按 H 或 Esc 返回，也可轻触画面或将鼠标移至左上角显示返回按钮。</p>
 </dialog>
 <div id="notice" role="status" hidden></div>
-<script defer src="assets/studio-cbef948854a9.js" onerror="document.querySelector('#loading span').textContent='加载失败，请刷新重试'"></script>
+<script defer src="assets/studio-137f133ccf6c.js" onerror="document.querySelector('#loading span').textContent='加载失败，请刷新重试'"></script>
 </body>
 </html>
